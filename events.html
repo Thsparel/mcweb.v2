@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - ZezzyCraft</title>
+    <link rel="stylesheet" href="globals.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cube"></i>
+                ZezzyCraft
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="store.html" class="nav-link">Store</a></li>
+                <li class="nav-item"><a href="info.html" class="nav-link">Server Info</a></li>
+                <li class="nav-item"><a href="events.html" class="nav-link active">Events</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Server Events</h1>
+            <p class="page-subtitle">Join exciting events and win amazing prizes!</p>
+        </div>
+    </section>
+
+    <section class="events-content">
+        <div class="container">
+            <!-- Upcoming Events -->
+            <div class="events-section">
+                <h2 class="section-title">Upcoming Events</h2>
+                <div class="events-grid">
+                    <div class="event-card featured">
+                        <div class="event-badge">FEATURED</div>
+                        <div class="event-header">
+                            <h3>Monthly Build Competition</h3>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i>
+                                December 15, 2024
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <p>Showcase your building skills in our monthly themed build competition! This month's theme: "Winter Wonderland".</p>
+                            <div class="event-prizes">
+                                <h4>Prizes:</h4>
+                                <ul>
+                                    <li>1st Place: Legend Rank + 10,000 coins</li>
+                                    <li>2nd Place: MVP Rank + 5,000 coins</li>
+                                    <li>3rd Place: VIP Rank + 2,000 coins</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <button class="event-button primary" onclick="registerForEvent('build-comp')">
+                                <i class="fas fa-user-plus"></i> Register Now
+                            </button>
+                            <span class="participants-count">
+                                <i class="fas fa-users"></i> 47 Registered
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-header">
+                            <h3>PvP Tournament</h3>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i>
+                                December 20, 2024
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <p>Test your combat skills in our weekly PvP tournament. Single elimination bracket with custom arenas.</p>
+                            <div class="event-prizes">
+                                <h4>Prizes:</h4>
+                                <ul>
+                                    <li>1st Place: 8,000 coins + Exclusive Sword</li>
+                                    <li>2nd Place: 4,000 coins</li>
+                                    <li>3rd Place: 2,000 coins</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <button class="event-button" onclick="registerForEvent('pvp-tournament')">
+                                <i class="fas fa-user-plus"></i> Register
+                            </button>
+                            <span class="participants-count">
+                                <i class="fas fa-users"></i> 32 Registered
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-header">
+                            <h3>Mob Hunting Contest</h3>
+                            <div class="event-date">
+                                <i class="far fa-calendar"></i>
+                                December 25, 2024
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <p>Hunt specific mobs to earn points! The player with the most points at the end wins amazing rewards.</p>
+                            <div class="event-prizes">
+                                <h4>Prizes:</h4>
+                                <ul>
+                                    <li>1st Place: 6,000 coins + Mob Hunter Title</li>
+                                    <li>2nd Place: 3,000 coins</li>
+                                    <li>3rd Place: 1,500 coins</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <button class="event-button" onclick="registerForEvent('mob-hunt')">
+                                <i class="fas fa-user-plus"></i> Register
+                            </button>
+                            <span class="participants-count">
+                                <i class="fas fa-users"></i> 28 Registered
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ongoing Events -->
+            <div class="events-section">
+                <h2 class="section-title">Ongoing Events</h2>
+                <div class="events-grid">
+                    <div class="event-card ongoing">
+                        <div class="event-badge">ONGOING</div>
+                        <div class="event-header">
+                            <h3>Christmas Giveaway</h3>
+                            <div class="event-date">
+                                <i class="far fa-clock"></i>
+                                Ends: December 31, 2024
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <p>Daily login rewards and special Christmas-themed activities! Complete quests to earn exclusive rewards.</p>
+                            <div class="progress-container">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%"></div>
+                                </div>
+                                <span class="progress-text">65% of event completed</span>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <button class="event-button" onclick="joinEvent('christmas')">
+                                <i class="fas fa-play"></i> Join Event
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="event-card ongoing">
+                        <div class="event-badge">ONGOING</div>
+                        <div class="event-header">
+                            <h3>New Player Welcome</h3>
+                            <div class="event-date">
+                                <i class="far fa-clock"></i>
+                                Permanent
+                            </div>
+                        </div>
+                        <div class="event-details">
+                            <p>Special rewards for new players! Complete the starter questline to receive bonus coins and items.</p>
+                            <div class="event-prizes">
+                                <h4>Rewards:</h4>
+                                <ul>
+                                    <li>Starter Kit with tools and food</li>
+                                    <li>1,000 Welcome Coins</li>
+                                    <li>7-day VIP Trial</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="event-actions">
+                            <button class="event-button" onclick="joinEvent('welcome')">
+                                <i class="fas fa-play"></i> Claim Rewards
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Calendar -->
+            <div class="events-section">
+                <h2 class="section-title">Event Calendar</h2>
+                <div class="calendar">
+                    <div class="calendar-header">
+                        <button class="calendar-nav" onclick="changeMonth(-1)">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <h3 id="currentMonth">December 2024</h3>
+                        <button class="calendar-nav" onclick="changeMonth(1)">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <div class="calendar-grid" id="calendarGrid">
+                        <!-- Calendar will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZezzyCraft Events</h3>
+                    <p>Never miss out on exciting events and competitions!</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="store.html">Store</a></li>
+                        <li><a href="info.html">Server Info</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Event Notifications</h4>
+                    <p>Join our Discord to get event reminders!</p>
+                    <button class="discord-btn" onclick="joinDiscord()">
+                        <i class="fab fa-discord"></i> Join Discord
+                    </button>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ZezzyCraft. Created by <strong>Zezzy4Rever</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="logic.js"></script>
+    <script>
+        // Events page specific functionality
+        function registerForEvent(eventId) {
+            alert(`Successfully registered for ${eventId}! Check your in-game mail for confirmation.`);
+        }
+
+        function joinEvent(eventId) {
+            alert(`Joining ${eventId} event! Good luck!`);
+        }
+
+        function joinDiscord() {
+            window.open(CONFIG.CONTACT.DISCORD, '_blank');
+        }
+
+        // Calendar functionality
+        let currentDate = new Date();
+        
+        function renderCalendar() {
+            const calendarGrid = document.getElementById('calendarGrid');
+            const currentMonth = document.getElementById('currentMonth');
+            
+            const year = currentDate.getFullYear();
+            const month = currentDate.getMonth();
+            
+            currentMonth.textContent = currentDate.toLocaleString('default', { month: 'long', year: 'numeric' });
+            
+            // Clear previous calendar
+            calendarGrid.innerHTML = '';
+            
+            // Add day headers
+            const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+            days.forEach(day => {
+                const dayHeader = document.createElement('div');
+                dayHeader.className = 'calendar-day-header';
+                dayHeader.textContent = day;
+                calendarGrid.appendChild(dayHeader);
+            });
+            
+            // Get first day of month and total days
+            const firstDay = new Date(year, month, 1).getDay();
+            const totalDays = new Date(year, month + 1, 0).getDate();
+            
+            // Add empty cells for days before first day of month
+            for (let i = 0; i < firstDay; i++) {
+                const emptyCell = document.createElement('div');
+                emptyCell.className = 'calendar-day empty';
+                calendarGrid.appendChild(emptyCell);
+            }
+            
+            // Add days of the month
+            for (let day = 1; day <= totalDays; day++) {
+                const dayCell = document.createElement('div');
+                dayCell.className = 'calendar-day';
+                dayCell.textContent = day;
+                
+                // Add event indicators (example)
+                if (day === 15 || day === 20 || day === 25) {
+                    dayCell.classList.add('has-event');
+                }
+                
+                calendarGrid.appendChild(dayCell);
+            }
+        }
+        
+        function changeMonth(direction) {
+            currentDate.setMonth(currentDate.getMonth() + direction);
+            renderCalendar();
+        }
+        
+        // Initialize calendar
+        document.addEventListener('DOMContentLoaded', function() {
+            renderCalendar();
+        });
+    </script>
+</body>
+</html>
