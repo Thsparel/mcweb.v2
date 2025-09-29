@@ -289,11 +289,11 @@ Jika mengalami masalah:
 
 1. Cek Troubleshooting di atas
 2. Buka Issue di GitHub repository
-3. Contact Developer: zezzy4rever@email.com
+3. Contact Developer: essentsr@gmail.com
 
 🛡️ License
 
-Website ini dibuat oleh Zezzy4Rever dan dapat digunakan secara gratis untuk server Minecraft.
+Website ini dibuat oleh Zezzy4Rever dan dapat digunakan secara gratis untuk Komunitas server Minecraft.
 
 🌟 Credits
 
